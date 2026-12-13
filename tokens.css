@@ -1,0 +1,23 @@
+/* Game Assistant brand v2, "Cinematic" (agreed 11 Oct 2026).
+   Source: game-assistant docs/superpowers/specs/2026-10-11-cinematic-redesign-design.md §3.
+   One accent only. Crimson is for fills behind dark text, labels on black, the
+   countdown seconds and underlines; white text on crimson fails contrast below 19px bold. */
+:root {
+  --ga-bg: #000000;
+  --ga-surface: #121214;
+  --ga-card: #1c1c1e;
+  --ga-card-hi: #2a2a2a;
+  --ga-line: #26262a;
+  --ga-accent: #e5304b;
+  --ga-text: #ffffff;
+  --ga-muted: #8e8e93;
+  --ga-faint: #808085; /* small print; 4.7:1 on surface */
+
+  --ga-font-display: "Oswald", "Arial Narrow", sans-serif; /* 600/700, uppercase */
+  --ga-font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --ga-r-btn: 7px;
+  --ga-r-card: 10px;
+  --ga-r-poster: 14px;
+  --ga-r-sheet: 18px;
+}
